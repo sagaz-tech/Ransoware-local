@@ -1,2 +1,2 @@
-# keylogger-local
-Keylogger inicial, com ideia de recuperar todo o conteúdo digitalizado pela vítima e ser capturado e enviado pelo SMTP do Google, onde somente o caçador tenha acesso.
+# Ransoware-local
+este projeto tem como objetivo de demonstrar como é estruturado um ataque para encriptar dados e descriptar. 
