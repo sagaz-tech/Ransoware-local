@@ -1,4 +1,4 @@
-# Ransoware-local
+# Ransoware
 este projeto tem como objetivo de demonstrar como é estruturado um ataque para encriptar dados e descriptar. 
 
 lembrando que todos os teste foram feitos em um abiente seguro -VsCODE- para estudar e etender como funciona para podemos nos proteger desse tipo de ataque. 
